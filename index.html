@@ -1,178 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pranaya Poudel | Portfolio</title>
-    <link rel="icon" type="image/png" href="assets/images/pranaya.jpg">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-    <canvas id="matrixCanvas"></canvas>
-    <div class="cursor-glow"></div>
-
-    <header class="header" id="header">
-        <a href="#home" class="logo">Pranaya</a>
-
-        <nav class="navbar" id="navbar">
-            <a href="#home" class="nav-link active">Home</a>
-            <a href="#about" class="nav-link">About</a>
-            <a href="#skills" class="nav-link">Skills</a>
-            <a href="#projects" class="nav-link">Projects</a>
-            <a href="#contact" class="nav-link">Contact</a>
-        </nav>
-
-        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
-            <i class='bx bx-menu'></i>
-        </button>
-    </header>
-
-    <main>
-        <section id="home" class="home section">
-            <div class="home-content reveal">
-                <span class="eyebrow">Computer Science Student</span>
-                <h1>Pranaya Poudel</h1>
-                <h2>I build <span class="pro-text"></span></h2>
-                <p>
-                    I focus on AI, scalable web applications, and high performance systems.
-                    I love building projects that solve real problems and strengthen my engineering skills.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="files/PranayaCV.pdf" class="btn btn-secondary" download>Download CV</a>
-                </div>
-
-                <div class="home-sci">
-                    <a href="https://github.com/Kalevaii" target="_blank" rel="noopener noreferrer"><i class='bx bxl-github'></i></a>
-                    <a href="https://www.linkedin.com/in/pranaya-poudel-5442a8338/" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin'></i></a>
-                    <a href="https://www.facebook.com/bfw.pranaya" target="_blank" rel="noopener noreferrer"><i class='bx bxl-facebook'></i></a>
-                </div>
-            </div>
-
-            <div class="home-img reveal reveal-delay">
-                <div class="image-ring">
-                    <img src="assets/images/pranaya.jpg" alt="Pranaya Poudel">
-                </div>
-            </div>
-        </section>
-
-        <section id="about" class="section">
-            <div class="section-heading reveal">
-                <span class="section-tag">About</span>
-                <h2>About Me</h2>
-            </div>
-
-            <div class="about-card reveal reveal-delay">
-                <p>
-                    I am Pranaya Poudel, an AI and cloud computing enthusiast with a strong foundation in
-                    Python, C++, web development, and problem solving. I enjoy creating intelligent systems,
-                    modern user experiences, and projects that connect software with real-world impact.
-                </p>
-            </div>
-        </section>
-
-        <section id="skills" class="section">
-            <div class="section-heading reveal">
-                <span class="section-tag">Skills</span>
-                <h2>Tech Stack</h2>
-            </div>
-
-            <div class="skills-grid">
-                <div class="skill-card reveal">
-                    <h3>Programming</h3>
-                    <p>Python, C++, JavaScript</p>
-                </div>
-
-                <div class="skill-card reveal reveal-delay-1">
-                    <h3>Web</h3>
-                    <p>HTML, CSS, Responsive UI, Frontend Development</p>
-                </div>
-
-                <div class="skill-card reveal reveal-delay-2">
-                    <h3>AI Tools</h3>
-                    <p>NumPy, Pandas, Matplotlib, ML Fundamentals</p>
-                </div>
-
-                <div class="skill-card reveal">
-                    <h3>Cloud</h3>
-                    <p>Cloud Computing Concepts, Deployment Basics</p>
-                </div>
-
-                <div class="skill-card reveal reveal-delay-1">
-                    <h3>CS Core</h3>
-                    <p>Data Structures, Algorithms, Problem Solving</p>
-                </div>
-
-                <div class="skill-card reveal reveal-delay-2">
-                    <h3>Tools</h3>
-                    <p>Git, GitHub, VS Code, CLion</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="section">
-            <div class="section-heading reveal">
-                <span class="section-tag">Projects</span>
-                <h2>Featured Work</h2>
-            </div>
-
-            <div class="projects-grid">
-                <article class="project-card reveal">
-                    <div class="project-top">
-                        <span class="project-badge">Simulation</span>
-                        <i class='bx bx-store-alt project-icon'></i>
-                    </div>
-                    <h3>Library Inventory Validator</h3>
-                    <p>
-                        A Python tool that audits library inventory batches for metadata quality, barcode validity, 
-                        and RFID tag format — built to demonstrate skills in cataloging, metadata management, and data quality assurance.
-                    </p>
-                    <div class="project-links">
-                        <a href="https://libraryvalidator-4dv3ye5scppuyyypkqfwuw.streamlit.app/" target="_blank" rel="noopener noreferrer">Link</a>
-                    </div>
-                </article>
-
-                <article class="project-card reveal reveal-delay-1">
-                    <div class="project-top">
-                        <span class="project-badge">Recommendation</span>
-                        <i class='bx bx-buildings project-icon'></i>
-                    </div>
-                    <h3>Property Recommendation System</h3>
-                    <p>
-                        A Python-based recommendation project for property management and matching user
-                        preferences with relevant results.
-                    </p>
-                    <div class="project-links">
-                        <a href="https://github.com/Kalevaii" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="section-heading reveal">
-                <span class="section-tag">Contact</span>
-                <h2>Let’s Connect</h2>
-            </div>
-
-            <div class="contact-card reveal reveal-delay">
-                <p>Have an opportunity, project, or collaboration in mind?</p>
-                <a href="mailto:pranayapoudel109@gmail.com" class="contact-email">pranayapoudel109@gmail.com</a>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <p>© 2026 Pranaya Poudel</p>
-    </footer>
-
-    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
-    <script src="js/matrix.js"></script>
-    <script src="js/script.js"></script>
-</body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pranaya Poudel • Chandragiri</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#181536;color:#fff4d2;font:16px system-ui;overflow:hidden}canvas{width:100%;height:100%;position:absolute;image-rendering:pixelated}header,footer{position:absolute;left:4%;right:4%;display:flex;align-items:center;gap:10px}header{top:4%}footer{bottom:4%;justify-content:center}b,small,button,a{font:bold 14px monospace}b{margin-right:auto;letter-spacing:1px}button,a{display:inline-block;cursor:pointer;text-decoration:none;padding:12px 16px;color:inherit;background:#211b40;border:2px solid #100f2a;border-radius:9px;box-shadow:0 3px #100f2a;touch-action:none;user-select:none}button:hover,a:hover,button:focus-visible,.gold{background:#ffcb60;color:#231837}button:active{transform:translateY(3px)}main{position:absolute;top:16%;width:100%;text-align:center;text-shadow:0 3px #35214d;pointer-events:none}small{letter-spacing:3px;color:#ffdc83}h1{font:1000 clamp(36px,7.6vw,112px)/1 system-ui;letter-spacing:-.065em;margin:10px 0 14px;text-shadow:0 4px #bb584c,0 8px #472247}main p{font-weight:600;margin:0;font-size:clamp(14px,1.5vw,22px)}#enter{min-width:175px}dialog{color:inherit;background:#201c3a;border:2px solid #ffcb60;border-radius:16px;padding:28px;width:min(510px,92%);max-height:85dvh;line-height:1.6}dialog::backdrop{background:#090b21aa}dialog button,dialog a{margin:5px 4px 5px 0;background:#373158}dialog img{width:87px;height:95px;object-fit:cover;float:right;border-radius:10px;margin:8px}h2{margin:8px 0;font-size:30px}h3{margin-bottom:0;color:#ffcb60}#close{float:right}#hint{position:absolute;bottom:15%;left:50%;transform:translateX(-50%);white-space:nowrap;font:bold 13px monospace;text-shadow:1px 2px #100e2c} @media(max-width:600px){b{font-size:11px}header{gap:5px}button,a{padding:11px 10px;font-size:13px}small{font-size:11px}main{top:19%}h1{font-size:10.5vw}#hint{bottom:13%}}@media(max-height:550px){main{top:19%}h1{font-size:8vh;margin:2px}header{top:1%}#hint{display:none}footer{bottom:2%}button,a{padding:7px}}
+</style>
+<canvas aria-label="A pixel art motorcycle ride through Chandragiri at sunset"></canvas>
+<header><b>▲ PP / 01</b><button id="light" aria-label="Switch to night">☾</button><a href="files/PranayaCV.pdf" download>CV ↓</a><button id="menu">☰ Portfolio</button></header>
+<main><small>CHANDRAGIRI • NEPAL</small><h1>Pranaya Poudel</h1><p>Computer Science at Texas State University</p></main>
+<div id="hint">← → Ride &nbsp; · &nbsp; E Explore</div>
+<footer><button id="left" aria-label="Ride left">◀</button><button class="gold" id="enter">About me ↗</button><button id="right" aria-label="Ride right">▶</button></footer>
+<dialog><button id="close" aria-label="Close">×</button><article></article></dialog>
+<script>
+const $=s=>document.querySelector(s), c=$('canvas'),g=c.getContext('2d'),box=$('dialog')
+const names=['About me','Projects','AI lab','Skills','Contact']
+const info=[
+'<img src="assets/images/pranaya.jpg" alt="Pranaya Poudel"><p>Namaste! I’m Pranaya, a computer science student at Texas State University. This ride starts in my hometown, Chandragiri, Nepal.</p><p>My older brother introduced me to computers. Now I build Python tools and web apps, and I’m exploring how AI agents can check each other’s work.</p><a href="files/PranayaCV.pdf" download>Download CV ↓</a>',
+'<h3>Library Inventory Validator</h3><p>I built a Python tool to flag missing metadata, invalid barcodes and incorrectly formatted RFID tags in batches of library records.</p><a href="https://libraryvalidator-4dv3ye5scppuyyypkqfwuw.streamlit.app/">Try the validator ↗</a><h3>Property Recommendation System</h3><p>This Python project matches property listings to a user’s preferences.</p><a href="https://github.com/Kalevaii">My GitHub ↗</a>',
+'<h3>Research proposal</h3><p>Can a second AI agent spot unsupported claims in the first agent’s answer?</p><p>I’d compare a single model with a writer and a reviewer using the same source documents. I’d count unsupported claims, correct answers, and the time each approach takes.</p>',
+'<h3>Programming</h3>Python, C++, JavaScript, algorithms and data structures<h3>Web development</h3>HTML, CSS and responsive interfaces<h3>Machine learning</h3>NumPy, Pandas, Matplotlib and ML fundamentals<h3>Tools</h3>Git, GitHub, VS Code and CLion',
+'<p>Have a project in mind or a research question to explore together?</p><a href="mailto:pranayapoudel109@gmail.com">pranayapoudel109@gmail.com</a><br><a href="https://github.com/Kalevaii">GitHub ↗</a><a href="https://www.linkedin.com/in/pranaya-poudel-5442a8338/">LinkedIn ↗</a>']
+let pos=0,dir=0,face=1,target=null,night=false,w,h,last=0,t=0
+const stop=()=>Math.round(pos/240)
+function show(i){
+ dir=0;target=null
+ if(i>=0)pos=i*240
+ $('article').innerHTML='<small>CHANDRAGIRI</small><h2>'+(names[i]||'Portfolio')+'</h2>'+(info[i]||names.map((n,j)=>'<button data-i="'+j+'">0'+(j+1)+' &nbsp; '+n+' ↗</button>').join('<br>'))+(i>=0?'<hr><button data-i="'+((i+1)%5)+'">Next · '+names[(i+1)%5]+' →</button>':'')
+ if(!box.open)box.showModal()
+ box.scrollTop=0
+}
+box.onclick=e=>{if(e.target.dataset.i)show(+e.target.dataset.i);else if(e.target===box||e.target.id==='close')box.close()}
+$('#menu').onclick=()=>show(-1)
+$('#enter').onclick=()=>show(stop())
+$('#light').onclick=e=>{night=!night;e.target.textContent=night?'☀':'☾';e.target.ariaLabel=night?'Switch to sunset':'Switch to night'}
+function ride(d){dir=face=d;target=null}
+function release(){if(dir)target=Math.min(960,Math.max(0,240*(dir>0?Math.ceil((pos+.00001)/240):Math.floor((pos-.00001)/240))));dir=0}
+for(let d of [-1,1]){
+ let el=$(d<0?'#left':'#right')
+ el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);ride(d)}
+ el.onpointerup=release;el.onpointercancel=release
+ el.onclick=e=>{if(!e.detail){ride(d);release()}}
+}
+onkeydown=e=>{if(box.open||e.repeat)return;let k=e.key.toLowerCase();if(['arrowleft','a'].includes(k))ride(-1);if(['arrowright','d'].includes(k))ride(1);if(k==='e')show(stop())}
+onkeyup=e=>{if(['arrowleft','arrowright','a','d'].includes(e.key.toLowerCase()))release()}
+onblur=release
+onresize=()=>{h=c.height=Math.max(200,Math.round(innerHeight/Math.max(1.6,innerHeight/315)));w=c.width=Math.round(h*innerWidth/innerHeight)}
+onresize()
+const ink='#171633',gold='#ffca65',red='#db473b',R=Math.round,S=Math.sin
+function rect(x,y,a,b,color){g.fillStyle=color;g.fillRect(R(x),R(y),R(a),R(b))}
+function disc(x,y,r,col){for(let j=-r;j<=r;j++){let a=Math.floor(Math.sqrt(r*r-j*j));rect(x-a,y+j,a*2+1,1,col)}}
+function rand(i){let z=S(i*312.13)*3745;return z-Math.floor(z)}
+function pine(x,y,a){rect(x-1,y-a,2,a,ink);for(let j=0;j<a-3;j++){let b=Math.floor(j*.15+j%7*.5);rect(x-b,y-a+j,b*2+1,1,j%7<2?'#423352':ink)}}
+function house(x,y,i){
+ let roof=[red,'#238487','#677bc4','#b65437','#d64251'][i]
+ rect(x-24,y-32,48,32,ink);rect(x-22,y-29,44,29,'#b55349');rect(x-21,y-28,40,11,'#f59858')
+ for(let a=-17;a<=17;a+=8){rect(x+a,y-27,6,9,ink);rect(x+a+1,y-26,3,6,gold)}
+ rect(x-26,y-17,52,3,ink);rect(x-6,y-13,12,13,ink)
+ for(let a of [-19,11]){rect(x+a,y-12,9,9,ink);rect(x+a+1,y-11,6,6,gold)}
+ for(let j=0;j<11;j++){let b=14+j*1.6;rect(x-b,y-43+j,2*b,1,j%3?roof:ink)}
+ rect(x-31,y-33,62,3,ink)
+ if(i===2){disc(x,y-47,10,'#65d5db');rect(x-12,y-47,24,5,ink);rect(x,y-62,1,9,ink);disc(x,y-63,2,red)}
+}
+function frame(now){
+ let dt=Math.min(.05,(now-last)/1000);last=now;t+=dt
+ let v=dt*124
+ if(dir)pos=Math.min(960,Math.max(0,pos+dir*v))
+ else if(target!==null){pos+=Math.sign(target-pos)*Math.min(v,Math.abs(target-pos));if(pos===target)target=null}
+ let i=stop(),y=R(h*.74),x=R(w*.5)
+ if($('#enter').textContent!==names[i]+' ↗'){$('#enter').textContent=names[i]+' ↗';$('b').textContent='▲ PP / 0'+(i+1)}
+ let sky=g.createLinearGradient(0,0,0,y)
+ ;(night?['#0a102b','#302964','#6561aa','#cb79a2']:['#302357','#78528d','#fc8774','#ffda85']).forEach((a,j)=>sky.addColorStop([0,.42,.74,1][j],a))
+ rect(0,0,w,h,sky)
+ for(let j=0;j<w/3;j++)rect(rand(j)*w,rand(j+432)*y*.65,1,1,'#fffbd999')
+ let sx=w*.67
+ disc(sx,h*.51,20,night?'#fff4db':'#ffefab')
+ for(let j=0;j<32;j++){let a=(rand(j)*w*1.4+t*2)%(w+90)-70,b=h*(.4+.21*rand(j+55));rect(a,b,14+rand(j+21)*48,1,night?'#8a73ab':'#ffbc92');rect(a+9,b-2,16,2,night?'#625493':'#ffa580')}
+ for(let l=0;l<4;l++)for(let j=0;j<w;j++){
+ let a=j+pos*(.07+l*.12),z=Math.abs((a+33)%89-44),b=R(h*(.48+l*.065)+z*(l?.25:.95)+7*S(a*.067+l)+2*S(a*.32)+rand(R(a))*3)
+ rect(j,b,1,h,[night?'#565499':'#a76a8d','#674979','#493c69','#2e2a51'][l])
+ if(!l&&z<19)rect(j,b,1,(19-z)*(.6+.45*S(a*.7)),night?'#a297d6':'#ffd6b5')
+ if(l===2&&rand(R(a))>.7)rect(j,b+3,1,1,gold)
+ }
+ // Hilltop pagoda and cable line
+ let tx=w*.84-pos*.035,ty=h*.55
+ for(let j=-65;j<66;j++)rect(tx+j,ty+Math.abs(j)*.46,1,90,'#342849')
+ for(let k=0;k<3;k++){
+ let a=14-k*3,b=ty-k*10
+ rect(tx-a/2,b-9,a,10,ink);rect(tx-2,b-7,3,6,gold)
+ for(let j=-a;j<=a;j++)rect(tx+j,b-15+Math.abs(j)*.45-(Math.abs(j)>a-3?2:0),1,4,ink)
+ }
+ rect(tx,ty-42,1,9,gold)
+ for(let j=0;j<w;j++)rect(j,h*.39-j*.17,1,1,ink)
+ for(let j=0;j<w+150;j+=145){
+ let a=(j+t*8)%(w+145)-22,b=h*.39-a*.17
+ rect(a,b,2,9,ink);rect(a-9,b+8,20,15,ink);rect(a-8,b+9,18,12,red)
+ for(let k=-6;k<9;k+=5)rect(a+k,b+10,4,6,'#372446')
+ rect(a-6,b+18,14,1,gold)
+ }
+ for(let j=-120;j<w+120;j+=12){let n=j/12+Math.floor(pos/12);pine(j-pos%12,y,12+R(rand(n)*36))}
+ for(let j=0;j<5;j++){let a=x+240*j-pos;if(a>-50&&a<w+50)house(a,y,j)}
+ for(let j=0;j<w;j++){let a=(j+pos)%120,b=y-56+13*S(a*Math.PI/120);rect(j,b,1,1,ink);if(a%8<6)rect(j,b+1,1,5,['#ef5050',gold,'#32aaa5','#eff1cf','#527fcd'][Math.floor(a/8)%5]);if(a<2)rect(j,b-3,2,63,ink)}
+ rect(0,y,w,h,ink);rect(0,y,w,3,'#cd7859');rect(0,y+3,w,16,'#49405c')
+ for(let j=-40;j<w;j+=31)rect(j-pos%31,y+12,15,1,'#c89b89')
+ g.save();g.translate(x,y+11);g.scale(face,1)
+ for(let a of [-10,10]){disc(a,-4,5,ink);disc(a,-4,3,'#988399');disc(a,-4,2,ink)}
+ rect(-10,-11,18,6,red);rect(-9,-12,8,3,ink);rect(8,-12,4,3,gold);rect(-5,-20,8,10,'#19b8b1');rect(-3,-18,11,3,'#77e3cb');rect(-4,-12,7,7,ink)
+ disc(0,-24,6,ink);rect(-4,-28,8,3,gold);rect(1,-25,6,3,'#a9ebea');rect(-12,-20,9,2,red)
+ g.restore()
+ requestAnimationFrame(frame)
+}
+requestAnimationFrame(frame)
+</script>
 </html>
